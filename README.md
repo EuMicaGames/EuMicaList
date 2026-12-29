@@ -83,10 +83,20 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 | [ArtCraft](https://github.com/storytold/artcraft) | `Win` `Linux` | Estúdio de criação com IA para artistas, o carro-chefe da suíte. | — |
 | [WordCraft](https://github.com/storytold/wordcraft) | `Win` `Linux` `Web` | Editor de textos e documentos. | Microsoft Word |
 | [GridCraft](https://github.com/storytold/gridcraft) | `Win` `Linux` `Web` | Editor de planilhas. | Microsoft Excel |
+| [DeckCraft](https://github.com/storytold/deckcraft) | `Win` `Linux` `Web` | Apresentações de slides, com suporte a arquivos `.pptx`. | Microsoft PowerPoint |
 | [PDFCraft](https://github.com/storytold/pdfcraft) | `Win` `Linux` `Web` | Leitor e editor de PDF: organiza, combina, divide e protege arquivos. | Adobe Acrobat Pro |
+| [DesignCraft](https://github.com/storytold/designcraft) | `Win` `Linux` `Web` | Diagramação de páginas e publicações. | Adobe InDesign |
 | [PhotoCraft](https://github.com/storytold/photocraft) | `Win` `Linux` `Web` | Edição de imagens com camadas, máscaras e suporte a PSD. | Adobe Photoshop |
+| [LightCraft](https://github.com/storytold/lightcraft) | `Win` `Linux` `Web` | Biblioteca de fotos e revelação de arquivos RAW, sem alterar o original. | Adobe Lightroom |
 | [VectorCraft](https://github.com/storytold/vectorcraft) | `Win` `Linux` `Web` | Desenho e ilustração vetorial. | Adobe Illustrator |
+| [FigCraft](https://github.com/storytold/figcraft) | `Win` `Linux` `Web` | Design e prototipagem de interfaces. | Figma |
+| [StencilCraft](https://github.com/storytold/stencilcraft) | `Win` `Linux` | Preparação de estênceis e arquivos de corte para laser, vinil e lâmina. | — |
+| [CADCraft](https://github.com/storytold/cadcraft) | `Win` `Linux` `Web` | Desenho técnico e projeto CAD em 2D e 3D. | AutoCAD |
+| [TextureCraft](https://github.com/storytold/texturecraft) | `Win` `Linux` `Web` | Pintura de texturas em modelos 3D. | Adobe Substance 3D Painter |
+| [MaterialCraft](https://github.com/storytold/materialcraft) | `Win` `Linux` `Web` | Criação de materiais procedurais por nós. | Adobe Substance 3D Designer |
+| [FilmCraft](https://github.com/storytold/filmcraft) | `Win` `Linux` `Web` | Edição de vídeo não linear, com cor e som. | Adobe Premiere Pro / DaVinci Resolve |
 | [EffectCraft](https://github.com/storytold/effectcraft) | `Win` `Linux` `Web` | Animação gráfica e efeitos visuais (*motion*). | Adobe After Effects |
+| [AniCraft](https://github.com/storytold/anicraft) | `Win` `Linux` | Animação vetorial 2D com linha do tempo e quadros-chave. | Adobe Animate |
 | [SoundCraft](https://github.com/storytold/soundcraft) | `Win` `Linux` `Web` | Gravação, edição e mixagem de áudio. | FL Studio / Pro Tools |
 
 ## Personalização do Windows
@@ -94,6 +104,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 | Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [Windhawk](https://github.com/ramensoftware/windhawk) | `Win` | Plataforma de mods que alteram a barra de tarefas, o Explorador de Arquivos e outros componentes do Windows. | — |
+| [Winhance](https://github.com/memstechtips/Winhance) | `Win` | Remove *bloatware*, otimiza e personaliza o Windows 10 e 11, além de gerenciar a instalação de programas. ⚠️ **Atenção:** crie um ponto de restauração antes de usar. | — |
 | [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | `Win` | Restaura comportamentos clássicos da barra de tarefas, menu Iniciar e Explorador. ⚠️ **Atenção:** grandes atualizações do Windows podem causar incompatibilidade temporária. | StartAllBack |
 | [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) | `Win` | Deixa a barra de tarefas transparente, desfocada ou com efeito acrílico. | — |
 | [TileIconifier](https://github.com/Jonno12345/TileIconifier) | `Win` | Cria blocos (*tiles*) personalizados no menu Iniciar em versões compatíveis do Windows. | — |
