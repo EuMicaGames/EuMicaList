@@ -198,5 +198,5 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 ---
 
 <p align="center">
-  <sub>Última atualização: Dezembro de 2026 • Mantido por EuMicaList</sub>
+  <sub>Última atualização: Dezembro de 2026 • Mantido por EuMicaGames</sub>
 </p>
