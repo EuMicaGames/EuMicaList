@@ -176,16 +176,18 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 
 | Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
-| [Millennium](https://github.com/SteamClientHomebrew/Millennium) | `Win` `Linux` | Carregador de temas e plugins para o cliente desktop da Steam; base dos dois plugins abaixo. | — |
+| [Millennium](https://github.com/SteamClientHomebrew/Millennium) | `Win` `Linux` | Carregador de temas e plugins para o cliente desktop da Steam; base dos plugins abaixo. | — |
 | [Easy SteamGrid](https://github.com/luthor112/steam-easygrid) | `Win` `Linux` | Plugin do Millennium que troca capas, banners, logos e ícones com o SteamGridDB, dentro da Steam. **Destaque:** troca em lote por coleção e backup das artes (requer chave de API). | — |
-| [JMcartridges](https://github.com/panedivitasei/JMcartridges) | `Win` `Linux` | Plugin do Millennium voltado a jogos não-Steam. **Destaque:** além das artes, adiciona descrições, conteúdo da comunidade e conquistas. | — |
+| [JMcartridges](https://github.com/panedivitasei/JMcartridges) | `Win` `Linux` | Plugin do Millennium voltado a jogos não-Steam. **Destaque:** além das artes, adiciona descrições, conteúdo da comunidade e conquistas. | Steam Cartridges |
+| [Extendium](https://github.com/BossSloth/Extendium) | `Win` `Linux` | Plugin do Millennium para a Steam que adiciona suporte a extensões do Chrome (com gerenciador próprio e instalação via Chrome Web Store ou arquivos locais). | — |
 | [UWPHook](https://github.com/BrianLima/UWPHook) | `Win` | Integra jogos da Microsoft Store e do Xbox App (UWP) diretamente à biblioteca da Steam. | — |
 
 ## Streaming de Jogos
 
 | Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
-| [Sunshine](https://github.com/SunshineStream/Sunshine) | `Win` `Linux` | Transmite jogos do **seu PC** para clientes Moonlight com baixa latência. | NVIDIA GameStream |
+| [Sunshine](https://github.com/SunshineStream/Sunshine) | `Win` `Linux` `Android` | Transmite jogos do **seu PC/Celular** para clientes Moonlight com baixa latência. | NVIDIA GameStream |
+| [Moonlight](https://github.com/moonlight-stream) | `Win` `Linux` `Android` | Cliente *open-source* para receber streaming de jogos (via Sunshine ou GameStream), com repos separados para PC, celular e outras plataformas. | NVIDIA GameStream |
 | ~~[OpenNOW](https://github.com/OpenCloudGaming/OpenNOW)~~ | `Win` `Linux` | ~~Cliente *open-source* não oficial para jogar **na nuvem** pelo GeForce NOW (requer conta própria).~~ | App oficial GeForce NOW |
 
 ## Usar com Cautela
