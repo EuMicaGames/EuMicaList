@@ -186,7 +186,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 | Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [Sunshine](https://github.com/SunshineStream/Sunshine) | `Win` `Linux` | Transmite jogos do **seu PC** para clientes Moonlight com baixa latência. | NVIDIA GameStream |
-| [OpenNOW](https://github.com/OpenCloudGaming/OpenNOW) | `Win` `Linux` | Cliente *open-source* não oficial para jogar **na nuvem** pelo GeForce NOW (requer conta própria). | App oficial GeForce NOW |
+| ~~[OpenNOW](https://github.com/OpenCloudGaming/OpenNOW)~~ | `Win` `Linux` | ~~Cliente *open-source* não oficial para jogar **na nuvem** pelo GeForce NOW (requer conta própria).~~ | App oficial GeForce NOW |
 
 ## Usar com Cautela
 
