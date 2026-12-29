@@ -36,7 +36,7 @@
 
 ## Downloads e Conversão
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [Parabolic](https://github.com/NickvisionApps/Parabolic) | `Win` `Linux` | Interface gráfica para o `yt-dlp`: baixa vídeos e áudios de diversos sites com escolha de formato e qualidade. | 4K Video Downloader |
 | [Seal](https://github.com/JunkFood02/Seal) | `Android` | Baixador de vídeo e áudio para Android, também baseado em `yt-dlp`. | SnapTube |
@@ -45,7 +45,7 @@
 
 ## Vídeo, Imagem e Voz
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [Drift](https://github.com/CutWire-Studios/Drift) | `Win` `Linux` `Android` | Editor de vídeo com linha do tempo multitrilha, efeitos, legendas e música. Sem assinatura, marca d’água ou conta. | CapCut |
 | [Concat](https://github.com/jub0t/Concat) | `Win` `Linux` `Android` | Editor de vídeo com motor em Rust, efeitos via GPU e processamento local (em beta). | CapCut |
@@ -58,7 +58,7 @@
 
 ## Música, Mídia e TV
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [YTMDesktop (AdBlocker)](https://github.com/ItsTauTvyDas/ytmdesktop-with-adblocker) | `Win` `Linux` | Cliente desktop do YouTube Music com bloqueio integrado de anúncios. ⚠️ **Atenção:** bloquear anúncios contraria os termos do YouTube. | YouTube Music Premium (em parte) |
 | [Spicetify](https://github.com/spicetify/cli) | `Win` `Linux` | Personaliza o cliente desktop do Spotify com temas e extensões via linha de comando. ⚠️ **Atenção:** modifica o cliente oficial. | — |
@@ -69,7 +69,7 @@
 
 ## Documentos e Produtividade
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [SumatraPDF](https://github.com/sumatrapdfreader/sumatrapdf) | `Win` | Leitor ultra-leve de PDF, ePub, MOBI, quadrinhos e outros formatos. **Dica:** prefira a versão *pre-release* no site oficial, que é bem mais atualizada. | Adobe Acrobat Reader |
 | [Zed i18n](https://github.com/LI-NA/zed-i18n) | `Win` `Linux` | Traduz a interface do editor de código Zed e publica builds localizados (projeto não oficial). | — |
@@ -78,7 +78,7 @@
 
 Projetos da organização `storytold`, agrupados por formarem um ecossistema criativo.
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [ArtCraft](https://github.com/storytold/artcraft) | `Win` `Linux` | Estúdio de criação com IA para artistas, o carro-chefe da suíte. | — |
 | [WordCraft](https://github.com/storytold/wordcraft) | `Win` `Linux` `Web` | Editor de textos e documentos. | Microsoft Word |
@@ -91,7 +91,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 
 ## Personalização do Windows
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [Windhawk](https://github.com/ramensoftware/windhawk) | `Win` | Plataforma de mods que alteram a barra de tarefas, o Explorador de Arquivos e outros componentes do Windows. | — |
 | [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | `Win` | Restaura comportamentos clássicos da barra de tarefas, menu Iniciar e Explorador. ⚠️ **Atenção:** grandes atualizações do Windows podem causar incompatibilidade temporária. | StartAllBack |
@@ -102,7 +102,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 
 ## Manutenção do Sistema
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [UniGetUI](https://github.com/Devolutions/UniGetUI) | `Win` `Linux` | Instala, atualiza e remove pacotes de vários gerenciadores (WinGet, Scoop, APT e outros). Foco principal no Windows. | — |
 | [Argus](https://github.com/Ray-lea/Argus) | `Win` | Gerenciador de tarefas escrito em Rust com histórico de uso, temperaturas, saúde de disco, conexões e bloqueios de arquivos. | Gerenciador de Tarefas |
@@ -115,7 +115,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 
 ## Rede e Segurança
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [DNS Changer](https://github.com/DnsChanger/dnsChanger-desktop) | `Win` `Linux` | Troca servidores DNS com lista de opções rápidas inclusa (possui também versão *pre-release* mais leve reescrita em Rust para Windows). | DNS Jumper |
 | [Portmaster](https://github.com/safing/portmaster) | `Win` `Linux` | Firewall e monitor de rede por aplicativo, com bloqueio de rastreadores e DNS criptografado. | GlassWire / Little Snitch |
@@ -123,7 +123,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 
 ## Hardware, Notebooks e Periféricos
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [OpenRGB](https://github.com/CalcProgrammer1/OpenRGB) | `Win` `Linux` | Controla a iluminação RGB de periféricos e componentes de várias marcas em um único app. | iCUE / Razer Synapse |
 | [DS4Windows](https://github.com/ds4windowsapp/DS4Windows) | `Win` | Permite usar controles de PlayStation no Windows com mapeamento de botões e emulação de controle Xbox. | — |
@@ -139,7 +139,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 
 > ⚠️ **Aviso Anti-Cheat:** Mods que injetam DLLs podem acionar sistemas anti-cheat e causar banimento em jogos online. Utilize-os apenas em jogos *single-player*.
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [DLSS Swapper](https://github.com/beeradmoore/dlss-swapper) | `Win` | Atualiza ou alterna versões das DLLs de DLSS, FSR e XeSS por jogo, com backup e restauração. | — |
 | [OptiScaler Client](https://github.com/Optiscaler-Client/Optiscaler-Client) | `Win` | Detecta jogos instalados e gerencia a instalação, atualização e perfis do OptiScaler. | — |
@@ -153,7 +153,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 
 ## Launchers e Jogos
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) | `Win` `Linux` | Launcher para Epic, GOG e Amazon. **Destaque:** projeto consolidado, com saves na nuvem e gestão de Wine/Proton no Linux. | Epic Games Launcher / GOG Galaxy |
 | [Irori](https://github.com/irori-app/irori) | `Win` `Linux` | Launcher que reúne lojas, Steam, emuladores e ports nativos. **Destaque:** mais fontes em uma só biblioteca, nativo em Rust e sem navegador embutido; importa a biblioteca do Heroic. | Playnite / GOG Galaxy |
@@ -163,7 +163,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 
 ## Steam
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [Millennium](https://github.com/SteamClientHomebrew/Millennium) | `Win` `Linux` | Carregador de temas e plugins para o cliente desktop da Steam; base dos dois plugins abaixo. | — |
 | [Easy SteamGrid](https://github.com/luthor112/steam-easygrid) | `Win` `Linux` | Plugin do Millennium que troca capas, banners, logos e ícones com o SteamGridDB, dentro da Steam. **Destaque:** troca em lote por coleção e backup das artes (requer chave de API). | — |
@@ -172,7 +172,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 
 ## Streaming de Jogos
 
-| Projeto | Plataforma | O que faz | Alternativa a |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [Sunshine](https://github.com/SunshineStream/Sunshine) | `Win` `Linux` | Transmite jogos do **seu PC** para clientes Moonlight com baixa latência. | NVIDIA GameStream |
 | [OpenNOW](https://github.com/OpenCloudGaming/OpenNOW) | `Win` `Linux` | Cliente *open-source* não oficial para jogar **na nuvem** pelo GeForce NOW (requer conta própria). | App oficial GeForce NOW |
@@ -181,7 +181,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 
 > ⚠️ **Isenção de responsabilidade:** As ferramentas abaixo podem violar termos de serviço, alterar licenciamento ou reduzir a proteção nativa do sistema operacional. O uso é de inteira responsabilidade do usuário.
 
-| Projeto | Plataforma | O que faz | Risco |
+| Projeto | Plataforma | <div align="center">O que faz</div> | Risco |
 | :--- | :---: | :--- | :--- |
 | [Microsoft Activation Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | `Win` | Scripts de ativação e diagnóstico para Windows e Microsoft Office. | ⚠️ Ativar sem licença válida viola os termos da Microsoft. |
 | [Windows Defender Remover](https://github.com/ionuttbara/windows-defender-remover) | `Win` | Remove ou desativa o Microsoft Defender e recursos de segurança. | ⚠️ Pode ser difícil reverter. |
