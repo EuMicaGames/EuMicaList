@@ -104,12 +104,12 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 | Projeto | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | [Windhawk](https://github.com/ramensoftware/windhawk) | `Win` | Plataforma de mods que alteram a barra de tarefas, o Explorador de Arquivos e outros componentes do Windows. | — |
+| [Lock Screen Live Wallpaper](https://github.com/grn15RenS/lock-screen-live-wallpaper) | `Win` | Mod do Windhawk que permite definir papéis de parede animados na tela de bloqueio do Windows. | Wallpaper Engine (só tela de bloqueio) |
 | [Winhance](https://github.com/memstechtips/Winhance) | `Win` | Remove *bloatware*, otimiza e personaliza o Windows 10 e 11, além de gerenciar a instalação de programas. ⚠️ **Atenção:** crie um ponto de restauração antes de usar. | — |
 | [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | `Win` | Restaura comportamentos clássicos da barra de tarefas, menu Iniciar e Explorador. ⚠️ **Atenção:** grandes atualizações do Windows podem causar incompatibilidade temporária. | StartAllBack |
 | [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) | `Win` | Deixa a barra de tarefas transparente, desfocada ou com efeito acrílico. | — |
 | [TileIconifier](https://github.com/Jonno12345/TileIconifier) | `Win` | Cria blocos (*tiles*) personalizados no menu Iniciar em versões compatíveis do Windows. | — |
 | [AccentColorizer](https://github.com/WinExperiments/AccentColorizer) | `Win` | Aplica a cor de destaque do Windows a elementos da interface que normalmente não a seguem. | — |
-| [Lock Screen Live Wallpaper](https://github.com/grn15RenS/lock-screen-live-wallpaper) | `Win` | Permite definir papéis de parede animados na tela de bloqueio do Windows. | Wallpaper Engine (só tela de bloqueio) |
 
 ## Manutenção do Sistema
 
