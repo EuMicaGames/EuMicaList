@@ -19,7 +19,7 @@ Curadoria pessoal de aplicativos, utilitários, mods e ajustes de sistema, com f
 - [Rede e Segurança](#rede-e-segurança)
 - [Hardware, Notebooks e Periféricos](#hardware-notebooks-e-periféricos)
 - [Gráficos e Desempenho em Jogos](#gráficos-e-desempenho-em-jogos)
-- [Steam, Jogos e Streaming Local](#steam-jogos-e-streaming-local)
+- [Steam, Jogos e Streaming](#steam-jogos-e-streaming)
 - [Usar com Cautela](#usar-com-cautela)
 
 ---
@@ -42,6 +42,9 @@ Curadoria pessoal de aplicativos, utilitários, mods e ajustes de sistema, com f
 | [Screenbox](https://github.com/huynhsontung/Screenbox) | Player de vídeo e áudio com visual moderno para Windows, baseado no motor do VLC. | Filmes e TV (Windows) |
 | [Upscayl](https://github.com/upscayl/upscayl) | Amplia e melhora imagens com IA, processando no próprio computador. | Topaz Gigapixel |
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | Estúdio de voz local: clonagem e criação de vozes, dublagem de vídeo, ditado, transcrição e audiolivros. Em beta. Use apenas vozes com autorização. | ElevenLabs |
+| [OBS Studio](https://github.com/obsproject/obs-studio) | Grava a tela e faz transmissões ao vivo, com cenas, várias fontes e plugins. | XSplit |
+| [LosslessCut](https://github.com/mifi/lossless-cut) | Corta e junta vídeos e áudios sem recodificar: rápido e sem perda de qualidade. | — |
+| [PhotoGIMP](https://github.com/Diolinux/PhotoGIMP) | Ajusta o GIMP com organização e atalhos parecidos com os do Photoshop. | Adobe Photoshop |
 
 ## Música, Mídia e TV
 
@@ -52,12 +55,14 @@ Curadoria pessoal de aplicativos, utilitários, mods e ajustes de sistema, com f
 | [NuvioDesktop](https://github.com/NuvioMedia/NuvioDesktop) | Cliente desktop para organizar e reproduzir mídia via streaming. | Stremio |
 | [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop) | Instala e gerencia aplicativos *homebrew* em TVs LG com webOS. | — |
 | [saimo-downloads](https://github.com/SaimoTV/saimo-downloads) | Repositório de distribuição de downloads e utilitários de mídia. | — |
+| [AiSList](https://github.com/Override92/AiSList) | Listas comunitárias de canais do YouTube com conteúdo majoritariamente gerado por IA, usadas pela extensão AiBlock para filtrá-los. | — |
 
 ## Documentos e Produtividade
 
 | Projeto | O que faz | Alternativa a |
 |---|---|---|
 | [SumatraPDF](https://github.com/sumatrapdfreader/sumatrapdf) | Leitor muito leve de PDF, ePub, MOBI, quadrinhos e outros formatos. **Dica:** a versão *pre-release* do site oficial costuma ser bem mais atualizada, mas pode ter falhas. | Adobe Acrobat Reader |
+| [zed-i18n](https://github.com/LI-NA/zed-i18n) | Traduz a interface do editor de código Zed e publica versões localizadas. Projeto não oficial. | — |
 
 ## Suíte ArtCraft
 
@@ -94,12 +99,14 @@ Projetos da organização `storytold`, agrupados por fazerem parte da mesma fam�
 | [CompactGUI](https://github.com/IridiumIO/CompactGUI) | Comprime jogos e programas com a compactação nativa do Windows para liberar espaço. | — |
 | [SquirrelDisk](https://github.com/adileo/squirreldisk) | Mostra visualmente o que ocupa espaço no disco. | WizTree / TreeSize |
 | [Ahk2Exe](https://github.com/AutoHotkey/Ahk2Exe) | Compilador oficial de scripts AutoHotkey para executáveis. | — |
+| [rustyfiles](https://github.com/gelenmedya/rustyfiles) | Gerenciador de arquivos rápido em Rust, com abas, painel duplo, busca instantânea e prévia. Para Windows e macOS. | Explorador de Arquivos / Finder |
+| [Ventoy](https://github.com/ventoy/Ventoy) | Cria um pendrive inicializável: basta copiar várias ISOs para ele e escolher qual abrir na inicialização. | Rufus / balenaEtcher |
 
 ## Rede e Segurança
 
 | Projeto | O que faz | Alternativa a |
 |---|---|---|
-| [DnsJumper](https://github.com/Ayx03/DnsJumper) | Testa e troca servidores DNS rapidamente. ⚠️ Confirme a procedência do repositório antes de baixar. | — |
+| [DNS Changer](https://github.com/DnsChanger/dnsChanger-desktop) | Troca servidores DNS com uma lista de boas opções já inclusa. Código aberto, para Windows, macOS e Linux. Há também a opção de uma versão em pré-lançamento, mais leve e reescrita em Rust, para Windows. | DNS Jumper |
 | [Portmaster](https://github.com/safing/portmaster) | Firewall e monitor de rede por aplicativo, com bloqueio de rastreadores e DNS seguro. | GlassWire / Little Snitch |
 | [A Better Antivirus](https://github.com/vulnix0x4/a-better-antivirus) | Detecta ladrões de senhas: cria credenciais-isca e congela o programa que tentar abri-las. **Complementa o antivírus, não o substitui.** Para Windows, macOS e Linux. | — |
 
@@ -115,6 +122,7 @@ Projetos da organização `storytold`, agrupados por fazerem parte da mesma fam�
 | [acer-nitro-power-limit-unlock](https://github.com/Faxcon/acer-nitro-power-limit-unlock) | Desbloqueia limites de energia em notebooks Acer Nitro. ⚠️ Pode elevar temperaturas e afetar estabilidade ou garantia. | — |
 | [DeltaT](https://github.com/azmurtaza/DeltaT) | Compara a temperatura do PC com a da sua cidade para revelar perda de refrigeração ao longo do tempo. | — |
 | [gpu-unlock](https://github.com/Zagitta/gpu-unlock) | Módulo para **Linux** que restaura a velocidade total de cálculos FP16/BF16 em GeForce, principalmente RTX 30. Voltado a IA, não a FPS. ⚠️ Atua em baixo nível na GPU. | — |
+| [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver) | Cria monitores virtuais no Windows, úteis para streaming, gravação e PCs sem monitor. | Adaptador HDMI virtual (dummy plug) |
 
 ## Gráficos e Desempenho em Jogos
 
@@ -131,13 +139,20 @@ Projetos da organização `storytold`, agrupados por fazerem parte da mesma fam�
 | [ANR](https://github.com/apex-compute/ANR) | *Apex Neural Rendering*: geração de quadros e upscaling por rede neural, para jogos com DLSS Frame Generation. Em beta. | DLSS / FSR |
 | [SCSKiller](https://github.com/BlueHeisenberg/SCSKiller) | Compila os shaders antes da partida para reduzir travadas (*shader stutter*). | — |
 
-## Steam, Jogos e Streaming Local
+## Steam, Jogos e Streaming
 
 | Projeto | O que faz | Alternativa a |
 |---|---|---|
 | [Millennium](https://github.com/SteamClientHomebrew/Millennium) | Carregador de temas e plugins para o cliente Steam. | — |
 | [steam-easygrid](https://github.com/luthor112/steam-easygrid) | Facilita a troca de capas e artes da biblioteca Steam. | — |
 | [Sunshine](https://github.com/SunshineStream/Sunshine) | Servidor para transmitir jogos do PC a outros aparelhos usando o cliente Moonlight. | NVIDIA GameStream |
+| [RecompLauncher](https://github.com/elripalda/RecompLauncher) | Encontra, instala e atualiza *recomps* (versões nativas para PC de jogos de console). Não fornece jogos: use sua própria cópia. | — |
+| [JMcartridges](https://github.com/panedivitasei/JMcartridges) | Plugin do Millennium que dá descrições, artes, conteúdo da comunidade e conquistas a jogos não Steam. | — |
+| [UWPHook](https://github.com/BrianLima/UWPHook) | Adiciona jogos da Microsoft Store e do Xbox (UWP) à biblioteca da Steam. | — |
+| [Borderless Gaming](https://github.com/andrewmd5/Borderless-Gaming) | Executa jogos em janela sem bordas ocupando a tela inteira. | — |
+| [Horizon](https://github.com/horizon-rust/horizon) | Reimplementação não oficial do Minecraft: Java Edition em Rust. Exige sua própria cópia do jogo. | Cliente do Minecraft: Java Edition |
+| [Velocity-Next](https://github.com/Mordaur/Velocity-Next) | Navega e edita arquivos e discos de Xbox 360. Faça backup antes de alterar dados. | — |
+| [OpenNOW](https://github.com/OpenCloudGaming/OpenNOW) | Cliente não oficial e de código aberto para o GeForce NOW. Requer sua própria conta. | App oficial do GeForce NOW |
 
 ## Usar com Cautela
 
@@ -146,9 +161,12 @@ Ferramentas que podem violar termos de serviço, envolver licenciamento ou reduz
 | Projeto | O que faz | Risco |
 |---|---|---|
 | [Microsoft Activation Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | Scripts de ativação e diagnóstico do Windows e do Office. | ⚠️ Ativar sem licença válida viola os termos da Microsoft. |
-| [Windows Defender Remover](https://github.com/ionuttbara/windows-defender-remover) | Remove ou desativa o Microsoft Defender e recursos de segurança. | ⚠️ Deixa o PC desprotegido e pode ser difícil reverter. |
-| [Defender Control](https://github.com/pgkt04/defender-control) | Desativa o Microsoft Defender e permite reativá-lo. Código aberto; o suporte ao Windows 11 é limitado a versões antigas. | ⚠️ Deixa o PC desprotegido; atualizações do Windows podem reativar o Defender. |
-| [LuaTools](https://github.com/madoiscool/LuaTools) | Gerencia manifestos e scripts Lua usados por *unlockers* da Steam. | ⚠️ Pode dar acesso a conteúdo não comprado; risco de banimento e problemas legais. |
+| [Windows Defender Remover](https://github.com/ionuttbara/windows-defender-remover) | Remove ou desativa o Microsoft Defender e recursos de segurança. | ⚠️ Pode ser difícil reverter. |
+| [Defender Control](https://github.com/pgkt04/defender-control) | Desativa o Microsoft Defender e permite reativá-lo. Código aberto; o suporte ao Windows 11 é limitado a versões antigas. | ⚠️ Pode ser difícil reverter. |
+| [LuaTools](https://github.com/madoiscool/LuaTools) | Gerencia manifestos e scripts Lua usados por *unlockers* da Steam. | ⚠️ Pode dar acesso a conteúdo não comprado; risco de banimento. |
 | [Steam Achievement Manager](https://github.com/gibbed/SteamAchievementManager) | Desbloqueia ou redefine conquistas manualmente. | ⚠️ Altera dados da conta; use por sua conta e risco. |
-| [discord-quest-completer](https://github.com/markterence/discord-quest-completer) | Automatiza a conclusão de missões do Discord. | ⚠️ Automação viola os termos do Discord. |
-| [orbshacker](https://github.com/strykey/orbshacker) | Mesma finalidade, via CMD/PowerShell, com suporte a títulos recentes como *Marathon*. | ⚠️ Risco de suspensão da conta. |
+| [discord-quest-completer](https://github.com/markterence/discord-quest-completer) | Automatiza a conclusão de missões do Discord. | ⚠️ Automação viola os termos do Discord; risco de suspensão da conta. |
+| [orbshacker](https://github.com/strykey/orbshacker) | Mesma finalidade, via CMD/PowerShell, com suporte a títulos recentes como *Marathon*. | ⚠️ Automação viola os termos do Discord; risco de suspensão da conta. |
+| [Hydra Launcher](https://github.com/hydralauncher/hydra) | Launcher que organiza a biblioteca e baixa jogos a partir de fontes adicionadas pelo usuário. | ⚠️ Fontes não verificadas ou não confiáveis podem conter malware. Verifique bem as fontes. |
+| [FMHY](https://github.com/fmhy/FMHY) | Grande índice comunitário de recursos gratuitos na internet. | ⚠️ Inclui links para conteúdo pirata; verifique cada fonte. |
+| [Morphe Manager](https://github.com/MorpheApp/morphe-manager) | Aplica modificações (*patches*) em aplicativos Android como YouTube, YouTube Music e Reddit, direto no celular e sem root. Baseado no ReVanced. | ⚠️ Modificar apps pode violar os termos dos serviços. |
