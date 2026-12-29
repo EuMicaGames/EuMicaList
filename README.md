@@ -10,7 +10,7 @@
 
 **Critérios de curadoria & como ler**
 - **Seleção:** Priorizo ferramentas leves, funcionais e com utilidade prática real (sem *bloatware* ou telemetria invasiva).
-- **Plataforma:** Indica onde o projeto roda oficialmente (`Win`, `Linux`, `Android`, `Web`). `Multi` indica que o projeto está disponível nas quatro.
+- **Plataforma:** Indica onde o projeto roda oficialmente (`Win`, `Linux`, `Android`, `Web`). `Multi` indica que o projeto está disponível em todas. O traço (`—`) indica que não há plataforma de execução definida (como listas ou arquivos de apoio).
 - **Alternativa a:** Software comercial ou nativo com proposta parecida. O traço (`—`) indica que não há equivalente direto.
 - ⚠️ **Atenção:** Leia a observação antes de usar; há risco para o sistema, para o hardware ou para a sua conta.
 
@@ -40,7 +40,7 @@
 | :--- | :---: | :--- | :--- |
 | [Parabolic](https://github.com/NickvisionApps/Parabolic) | `Win` `Linux` | Interface gráfica para o `yt-dlp`: baixa vídeos e áudios de diversos sites com escolha de formato e qualidade. | 4K Video Downloader |
 | [Seal](https://github.com/JunkFood02/Seal) | `Android` | Baixador de vídeo e áudio para Android, também baseado em `yt-dlp`. | SnapTube |
-| [AB Download Manager](https://github.com/amir1376/ab-download-manager) | `Multi` | Gerenciador de downloads com filas, organização e aceleração por conexões múltiplas e com extensão de navegador disponível. | Internet Download Manager |
+| [AB Download Manager](https://github.com/amir1376/ab-download-manager) | `Win` `Linux` `Android` | Gerenciador de downloads com filas, organização e aceleração por conexões múltiplas, com extensão de navegador disponível. | Internet Download Manager |
 | [File Converter](https://github.com/Tichau/FileConverter) | `Win` | Converte e comprime áudio, vídeo, imagens e documentos direto pelo menu de contexto do Windows. | Format Factory |
 
 ## Vídeo, Imagem e Voz
@@ -63,9 +63,9 @@
 | [YTMDesktop (AdBlocker)](https://github.com/ItsTauTvyDas/ytmdesktop-with-adblocker) | `Win` `Linux` | Cliente desktop do YouTube Music com bloqueio integrado de anúncios. ⚠️ **Atenção:** bloquear anúncios contraria os termos do YouTube. | YouTube Music Premium (em parte) |
 | [Spicetify](https://github.com/spicetify/cli) | `Win` `Linux` | Personaliza o cliente desktop do Spotify com temas e extensões via linha de comando. ⚠️ **Atenção:** modifica o cliente oficial. | — |
 | [NuvioDesktop](https://github.com/NuvioMedia/NuvioDesktop) | `Win` `Linux` | Cliente desktop para organizar e reproduzir mídia via streaming (em beta). | Stremio |
-| [SaimoTV](https://github.com/SaimoTV/saimo-downloads) | `Win` `Linux` `Android` | Instaladores do app de streaming Saimo TV, em português, para computadores, celulares e TVs. | — |
+| [SaimoTV](https://github.com/SaimoTV/saimo-downloads) | `Multi` | Instaladores do app de streaming Saimo TV, em português, para computadores, celulares e TVs, com acesso também pelo [site](https://saimo-tv.com.br/home). | — |
 | [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop) | `Win` `Linux` `Android` | Instala e gerencia aplicativos *homebrew* em TVs LG com sistema webOS. | — |
-| [AiSList](https://github.com/Override92/AiSList) | `Web` | Listas comunitárias de canais do YouTube com conteúdo majoritariamente gerado por IA, usadas pela extensão AiBlock para filtrá-los. | — |
+| [AiSList](https://github.com/Override92/AiSList) | `—` | Listas comunitárias de canais do YouTube com conteúdo majoritariamente gerado por IA, usadas pela extensão AiBlock para filtrá-los. | — |
 
 ## Documentos e Produtividade
 
@@ -109,7 +109,8 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 | [CompactGUI](https://github.com/IridiumIO/CompactGUI) | `Win` | Comprime jogos e programas usando a compactação nativa do Windows (CompactOS) para liberar espaço em disco. | — |
 | [SquirrelDisk](https://github.com/adileo/squirreldisk) | `Win` `Linux` | Analisador visual e rápido do que está ocupando espaço no armazenamento. | WizTree / TreeSize |
 | [RustyFiles](https://github.com/gelenmedya/rustyfiles) | `Win` `Linux` | Gerenciador de arquivos rápido em Rust com abas, painel duplo, busca instantânea e pré-visualização. | Explorador de Arquivos |
-| [Ventoy](https://github.com/ventoy/Ventoy) | `Win` `Linux` | Cria pendrives bootáveis multiboot: basta copiar várias ISOs para o drive e escolher qual iniciar no boot. | Rufus / balenaEtcher |
+| [Ventoy](https://github.com/ventoy/Ventoy) | `Win` `Linux` | Pendrive multiboot. **Destaque:** basta copiar várias ISOs para o drive e escolher qual iniciar no boot. | balenaEtcher |
+| [Rufus](https://github.com/pbatard/rufus) | `Win` | Cria pendrives bootáveis a partir de uma ISO. **Destaque:** simples e rápido para instalar um sistema específico. | balenaEtcher |
 | [Ahk2Exe](https://github.com/AutoHotkey/Ahk2Exe) | `Win` | Compilador oficial que transforma scripts AutoHotkey em executáveis standalone (`.exe`). | — |
 
 ## Rede e Segurança
@@ -156,7 +157,7 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 | :--- | :---: | :--- | :--- |
 | [Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) | `Win` `Linux` | Launcher para Epic, GOG e Amazon. **Destaque:** projeto consolidado, com saves na nuvem e gestão de Wine/Proton no Linux. | Epic Games Launcher / GOG Galaxy |
 | [Irori](https://github.com/irori-app/irori) | `Win` `Linux` | Launcher que reúne lojas, Steam, emuladores e ports nativos. **Destaque:** mais fontes em uma só biblioteca, nativo em Rust e sem navegador embutido; importa a biblioteca do Heroic. | Playnite / GOG Galaxy |
-| [RecompLauncher](https://github.com/elripalda/RecompLauncher) | `Multi` | Launcher dedicado a *recomps* (ports nativos de jogos de console; exige sua própria cópia). **Destaque:** especializado em encontrar, instalar e atualizar esses ports. | — |
+| [RecompLauncher](https://github.com/elripalda/RecompLauncher) | `Win` `Linux` `Android` | Launcher dedicado a *recomps* (ports nativos de jogos de console; exige sua própria cópia). **Destaque:** especializado em encontrar, instalar e atualizar esses ports. | — |
 | [Horizon](https://github.com/horizon-rust/horizon) | `Win` `Linux` | Reimplementação não oficial do Minecraft: Java Edition em Rust, com foco em desempenho (exige conta/cópia original). | Cliente oficial Minecraft Java |
 | [Velocity-Next](https://github.com/Mordaur/Velocity-Next) | `Win` `Linux` | Navega e edita arquivos, saves e discos de Xbox 360 (faça backup antes de modificar). | — |
 
