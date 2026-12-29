@@ -147,6 +147,7 @@ Ferramentas que podem violar termos de serviço, envolver licenciamento ou reduz
 |---|---|---|
 | [Microsoft Activation Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | Scripts de ativação e diagnóstico do Windows e do Office. | ⚠️ Ativar sem licença válida viola os termos da Microsoft. |
 | [Windows Defender Remover](https://github.com/ionuttbara/windows-defender-remover) | Remove ou desativa o Microsoft Defender e recursos de segurança. | ⚠️ Deixa o PC desprotegido e pode ser difícil reverter. |
+| [Defender Control](https://github.com/pgkt04/defender-control) | Desativa o Microsoft Defender e permite reativá-lo. Código aberto; o suporte ao Windows 11 é limitado a versões antigas. | ⚠️ Deixa o PC desprotegido; atualizações do Windows podem reativar o Defender. |
 | [LuaTools](https://github.com/madoiscool/LuaTools) | Gerencia manifestos e scripts Lua usados por *unlockers* da Steam. | ⚠️ Pode dar acesso a conteúdo não comprado; risco de banimento e problemas legais. |
 | [Steam Achievement Manager](https://github.com/gibbed/SteamAchievementManager) | Desbloqueia ou redefine conquistas manualmente. | ⚠️ Altera dados da conta; use por sua conta e risco. |
 | [discord-quest-completer](https://github.com/markterence/discord-quest-completer) | Automatiza a conclusão de missões do Discord. | ⚠️ Automação viola os termos do Discord. |
