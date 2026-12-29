@@ -1,4 +1,8 @@
-# EuMicaList
+<h1 align="center">EuMicaList</h1>
+
+<p align="center">
+  <img src="eumicalist.png" alt="Imagem de capa do EuMicaList: personagem de boné com hélice segurando um notebook" width="300">
+</p>
 
 Curadoria pessoal de aplicativos, utilitários, mods e ajustes de sistema, com foco em opções gratuitas e de código aberto ou disponível.
 
