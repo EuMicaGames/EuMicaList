@@ -1,7 +1,7 @@
 """Risca no README os repositórios que sumiram do GitHub (e desfaz se voltarem)."""
 import json, os, re, sys, urllib.error, urllib.request
 
-LINHA = re.compile(r'^\| (~~)?\[[^\]]+\]\(https://github\.com/([\w.-]+/[\w.-]+?)/?\)')
+LINHA = re.compile(r'^\| (?:~~)?(?:<img [^>]+>&nbsp;)?\[[^\]]+\]\(https://github\.com/([\w.-]+/[\w.-]+?)/?\)')
 
 def status(repo):
     """True = no ar, False = removido ou bloqueado, None = não deu para saber."""
@@ -32,11 +32,11 @@ def atualizar(md, consultar):
         if not m:
             continue
         total += 1
-        vivo = consultar(m[2])
+        vivo = consultar(m[1])
         if vivo is None:
             continue
         if not vivo:
-            mortos.append(m[2])
+            mortos.append(m[1])
         celulas = linha[2:-2].split(' | ')
         for n in (0, 2):  # nome e descrição
             celulas[n] = marcar(celulas[n], vivo)
