@@ -42,6 +42,7 @@
 | <img src="https://raw.githubusercontent.com/JunkFood02/Seal/HEAD/fastlane/metadata/android/en-US/images/icon.png" width="20" height="20" alt="">&nbsp;[Seal](https://github.com/JunkFood02/Seal) | `Android` | Baixador de vídeo e áudio para Android, também baseado em `yt-dlp`. | SnapTube |
 | <div align="center"><img src="https://raw.githubusercontent.com/amir1376/ab-download-manager/HEAD/desktop/app/icons/icon.png" width="20" height="20" alt=""><br>[AB Download Manager](https://github.com/amir1376/ab-download-manager)</div> | `Win` `Linux` `Android` | Gerenciador de downloads com filas, organização e aceleração por conexões múltiplas, com extensão de navegador disponível. | Internet Download Manager |
 | <img src="https://raw.githubusercontent.com/Tichau/FileConverter/HEAD/Resources/Icons/ApplicationIcon.png" width="20" height="20" alt="">&nbsp;[File&nbsp;Converter](https://github.com/Tichau/FileConverter) | `Win` | Converte e comprime áudio, vídeo, imagens e documentos direto pelo menu de contexto do Windows. | Format Factory |
+| <img src="https://raw.githubusercontent.com/M2Team/NanaZip/HEAD/Assets/NanaZip.png" width="20" height="20" alt="">&nbsp;[NanaZip](https://github.com/M2Team/NanaZip) | `Win` | Compactador de arquivos derivado do 7-Zip, com interface moderna e integração ao menu de contexto do Windows 10 e 11. | 7-Zip / WinRAR |
 
 ## Vídeo, Imagem e Voz
 
@@ -130,7 +131,9 @@ Projetos da organização `storytold`, agrupados por formarem um ecossistema cri
 | :--- | :---: | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/DnsChanger/dnsChanger-desktop/HEAD/public/icons/icon.png" width="20" height="20" alt="">&nbsp;[DNS&nbsp;Changer](https://github.com/DnsChanger/dnsChanger-desktop) | `Win` `Linux` | Troca servidores DNS com lista de opções rápidas inclusa (possui também versão *pre-release* mais leve reescrita em Rust para Windows). | DNS Jumper |
 | <img src="https://raw.githubusercontent.com/safing/portmaster/HEAD/assets/data/favicons/favicon-96x96.png" width="20" height="20" alt="">&nbsp;[Portmaster](https://github.com/safing/portmaster) | `Win` `Linux` | Firewall e monitor de rede por aplicativo, com bloqueio de rastreadores e DNS criptografado. | GlassWire / Little Snitch |
+| <img src="https://raw.githubusercontent.com/tailscale/tailscale-android/HEAD/metadata/en-US/images/icon.png" width="20" height="20" alt="">&nbsp;[Tailscale](https://github.com/tailscale/tailscale) | `Win` `Linux` `Android` | Cria uma rede privada entre seus dispositivos usando WireGuard, com pouca configuração. Os clientes são em parte *open-source*; o serviço de coordenação é proprietário. | Hamachi |
 | <div align="center"><img src="https://raw.githubusercontent.com/vulnix0x4/a-better-antivirus/HEAD/internal/install/appicon.png" width="20" height="20" alt=""><br>[A Better Antivirus](https://github.com/vulnix0x4/a-better-antivirus)</div> | `Win` `Linux` | Detecta *infostealers*: cria credenciais-isca e congela processos que tentarem lê-las (**complementa o antivírus, não o substitui**). | — |
+| <img src="https://raw.githubusercontent.com/bitwarden/clients/HEAD/apps/desktop/resources/icon.png" width="20" height="20" alt="">&nbsp;[Bitwarden](https://github.com/bitwarden/clients) | `Multi` | Gerenciador de senhas com sincronização e cofre acessível também pelo [site](https://vault.bitwarden.com). Código aberto, com alguns recursos sob licença própria. | 1Password / LastPass |
 
 ## Hardware, Notebooks e Periféricos
 
