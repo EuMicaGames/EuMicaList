@@ -75,7 +75,7 @@
 | Projeto&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Plataforma | <div align="center">O que faz</div> | Alternativa a |
 | :--- | :---: | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/sumatrapdfreader/sumatrapdf/HEAD/src/ng/linux/icons/sumatrapdf-128.png" width="20" height="20" alt="">&nbsp;[SumatraPDF](https://github.com/sumatrapdfreader/sumatrapdf) | `Win` | Leitor ultra-leve de PDF, ePub, MOBI, quadrinhos e outros formatos. **Dica:** prefira a versão *pre-release* no site oficial, que é bem mais atualizada. | Adobe Acrobat Reader |
-| <img src="https://github.com/zed-industries.png?size=40" width="20" height="20" alt="">&nbsp;[Zed](https://github.com/zed-industries/zed) | `Win` `Linux` `macOS` | Editor de código ultrarrápido escrito em Rust, com suporte a colaboração, Git e recursos opcionais de IA. | VS Code |
+| <img src="https://github.com/zed-industries.png?size=40" width="20" height="20" alt="">&nbsp;[Zed](https://github.com/zed-industries/zed) | `Win` `Linux` | Editor de código ultrarrápido escrito em Rust, com suporte a colaboração, Git e recursos opcionais de IA. | VS Code |
 | <img src="https://github.com/LI-NA.png?size=40" width="20" height="20" alt="">&nbsp;[Zed&nbsp;i18n](https://github.com/LI-NA/zed-i18n) | `Win` `Linux` | Traduz a interface do editor de código Zed e publica builds localizados (projeto não oficial). | — |
 
 ## Suíte ArtCraft
